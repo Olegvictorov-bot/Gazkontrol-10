@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f6f8" />
+    <title>Газконтроль — рабочее место поверителя</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="#" aria-label="Газконтроль, главная">
+          <span class="brand-mark">Г</span>
+          <span><strong>газконтроль</strong><small>рабочее место поверителя</small></span>
+        </a>
+        <div class="sidebar-label">РАБОЧАЯ ОБЛАСТЬ</div>
+        <nav class="navigation" aria-label="Основная навигация">
+          <button class="nav-item active" data-section="overview"><span>▦</span> Обзор</button>
+          <button class="nav-item" data-section="verification"><span>◎</span> Новая поверка</button>
+          <button class="nav-item" data-section="connection"><span>⌁</span> Подключение</button>
+          <button class="nav-item" data-section="documents"><span>▤</span> Документы</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="install-mini"><span class="mini-dot"></span><span>Установка</span><strong>Не подключена</strong></div>
+          <div class="sidebar-foot">Локальная версия · данные хранятся в браузере</div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="breadcrumbs">Рабочее место <span>/</span> <strong id="current-page">Обзор</strong></div>
+          <div class="user-chip"><span class="avatar">П</span><span>Поверитель</span></div>
+        </header>
+
+        <section class="page-section active" id="overview">
+          <div class="page-heading">
+            <div><p class="eyebrow">УСТАНОВКА · ГОСРЕЕСТР СИ</p><h1>Газконтроль</h1><p class="subtitle">Рабочее место для подготовки и проведения поверки счётчиков газа</p></div>
+            <button class="button button-primary" data-go="verification"><span>＋</span> Начать поверку</button>
+          </div>
+
+          <div class="notice notice-warning">
+            <span class="notice-icon">!</span>
+            <div><strong>Методика поверки не загружена</strong><p>Для официального расчёта и заключения нужна утверждённая методика — Приложение Б руководства ГАЗКОНТРОЛЬ-90028189.003 РЭ.</p></div>
+            <button class="text-button" data-go="documents">Документы <span>→</span></button>
+          </div>
+
+          <div class="stats-grid">
+            <article class="stat-card"><span class="stat-label">Регистрационный номер</span><strong class="stat-value">86624-22</strong><span class="stat-note">Утверждённый тип средства измерений</span></article>
+            <article class="stat-card"><span class="stat-label">Модели установки</span><strong class="stat-value">Газконтроль-6 / 10</strong><span class="stat-note">Выберите модель на шильдике</span></article>
+            <article class="stat-card"><span class="stat-label">Пределы расхода</span><strong class="stat-value">0,016–16 м³/ч</strong><span class="stat-note">Зависит от модели установки</span></article>
+            <article class="stat-card"><span class="stat-label">Погрешность установки</span><strong class="stat-value">±0,3 %</strong><span class="stat-note">Доверительная вероятность 0,95</span></article>
+          </div>
+
+          <div class="content-grid">
+            <article class="panel installation-panel">
+              <div class="panel-heading"><div><p class="eyebrow">ПАСПОРТ УСТАНОВКИ</p><h2>Параметры и условия работы</h2></div><span class="status-pill status-neutral">Нет связи</span></div>
+              <div class="model-picker">
+                <label class="model-option"><input type="radio" name="model" value="6" checked /><span><b>Газконтроль-6</b><small>0,016–10 м³/ч</small></span></label>
+                <label class="model-option"><input type="radio" name="model" value="10" /><span><b>Газконтроль-10</b><small>0,016–16 м³/ч</small></span></label>
+              </div>
+              <div class="details-list">
+                <div><span>Измерительная среда</span><strong>Атмосферный воздух</strong></div>
+                <div><span>Температура окружающей среды</span><strong>+10…+30 °C</strong></div>
+                <div><span>Относительная влажность</span><strong>30–80 %</strong></div>
+                <div><span>Абсолютное давление</span><strong>84–106,7 кПа</strong></div>
+                <div><span>Падение давления на счётчике</span><strong>Не более 6 кПа</strong></div>
+              </div>
+              <button class="button button-secondary full-width" data-go="connection">Настроить подключение <span>→</span></button>
+            </article>
+
+            <article class="panel readiness-panel">
+              <div class="panel-heading"><div><p class="eyebrow">ПЕРЕД НАЧАЛОМ</p><h2>Готовность к поверке</h2></div></div>
+              <div class="readiness-item"><span class="readiness-icon done">✓</span><div><strong>Характеристики установки</strong><small>Сведения из описания типа 86624-22</small></div></div>
+              <div class="readiness-item"><span class="readiness-icon pending">!</span><div><strong>Список типов счётчиков</strong><small>Нужен подтверждённый перечень применяемых СИ</small></div></div>
+              <div class="readiness-item"><span class="readiness-icon pending">!</span><div><strong>Методика и сопла</strong><small>Нужны приложение Б и схема выбора сопел</small></div></div>
+              <div class="readiness-foot">До загрузки документов приложение не формирует официальный результат поверки.</div>
+            </article>
+          </div>
+          <footer class="disclaimer">Прототип интерфейса. Перед применением в поверочной деятельности сверяйте данные с действующими документами на установку и утверждённой методикой.</footer>
+        </section>
+
+        <section class="page-section" id="verification">
+          <div class="page-heading"><div><p class="eyebrow">НОВАЯ ОПЕРАЦИЯ</p><h1>Проведение поверки</h1><p class="subtitle">Заполните данные средства измерений и внесите результаты наблюдений</p></div><span class="status-pill status-warning">Предварительный режим</span></div>
+          <div class="notice notice-warning"><span class="notice-icon">!</span><div><strong>Нет утверждённой методики и схемы сопел</strong><p>Данные счётчика и сопла ниже вводятся вручную. Они не подтверждают применимость счётчика к установке и не заменяют указания Приложения Б.</p></div></div>
+          <div class="content-grid verification-grid">
+            <article class="panel">
+              <div class="panel-heading"><div><p class="eyebrow">ШАГ 1</p><h2>Средство измерений</h2></div></div>
+              <div class="form-grid">
+                <label class="field"><span>Модель установки</span><select id="test-model"><option value="6">Газконтроль-6</option><option value="10">Газконтроль-10</option></select></label>
+                <label class="field"><span>Наименование счётчика</span><input id="meter-name" placeholder="Введите по паспорту / шильдику" /></label>
+                <label class="field"><span>Тип / модель счётчика</span><input id="meter-type" placeholder="Точное обозначение типа" /></label>
+                <label class="field"><span>Номер в Госреестре СИ</span><input id="registry-number" placeholder="Не заполнено — проверьте по документам" /></label>
+                <label class="field"><span>Заводской номер</span><input id="serial-number" placeholder="Номер средства измерений" /></label>
+                <label class="field"><span>Методика / документ</span><input id="method" placeholder="Будет доступно после загрузки методики" /></label>
+                <label class="field field-wide"><span>Выбранные критические сопла</span><input id="nozzles" placeholder="Сверьте маркировку и комбинацию с официальной схемой" /></label>
+              </div>
+              <div class="schematic-placeholder"><div class="scheme-icon">⌘</div><div><strong>Схема критических сопел не загружена</strong><p>Не выбирайте сопла по этой форме без схемы и правил из руководства установки.</p></div></div>
+            </article>
+
+            <article class="panel">
+              <div class="panel-heading"><div><p class="eyebrow">ШАГ 2</p><h2>Условия поверки</h2></div></div>
+              <div class="form-grid">
+                <label class="field"><span>Температура, °C</span><input id="temperature" type="number" step="0.1" placeholder="Например, 20,0" /></label>
+                <label class="field"><span>Относительная влажность, %</span><input id="humidity" type="number" step="0.1" placeholder="Например, 50" /></label>
+                <label class="field"><span>Абсолютное давление, кПа</span><input id="pressure" type="number" step="0.1" placeholder="Например, 100" /></label>
+                <label class="field"><span>Падение давления на счётчике, кПа</span><input id="pressure-drop" type="number" step="0.1" placeholder="Не более 6 кПа" /></label>
+              </div>
+              <div class="form-divider"></div>
+              <div class="panel-heading measurement-heading"><div><p class="eyebrow">ШАГ 3</p><h2>Измерения</h2></div><button id="add-row" class="button button-secondary button-small">＋ Добавить точку</button></div>
+              <div class="table-wrap">
+                <table><thead><tr><th>Точка</th><th>Расход, м³/ч</th><th>Эталонный объём, м³</th><th>Объём счётчика, м³</th><th></th></tr></thead><tbody id="measurement-rows"></tbody></table>
+              </div>
+              <div class="calculation-box"><div><strong>Предварительная относительная разность</strong><small>(объём счётчика − эталонный объём) / эталонный объём × 100 %</small></div><button id="calculate" class="button button-primary">Рассчитать разность</button></div>
+              <div id="result" class="result-box" aria-live="polite" hidden></div>
+              <p class="result-caveat">Информационный расчёт по введённым объёмам. Не является расчётом по методике поверки; допуск и заключение о годности не определяются.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="page-section" id="connection">
+          <div class="page-heading"><div><p class="eyebrow">СВЯЗЬ С УСТАНОВКОЙ</p><h1>Подключение</h1><p class="subtitle">Откройте веб-интерфейс установки в локальной сети Wi‑Fi</p></div></div>
+          <div class="connection-layout">
+            <article class="panel">
+              <div class="panel-heading"><div><p class="eyebrow">WI-FI</p><h2>Веб-интерфейс Газконтроль</h2></div><span class="status-pill status-neutral" id="connection-status">Адрес не задан</span></div>
+              <p class="body-copy">Подключите телефон или компьютер к сети Wi‑Fi установки, затем введите адрес её веб-интерфейса из руководства или у администратора установки. Приложение откроет страницу установки в отдельной вкладке.</p>
+              <label class="field connection-field"><span>Адрес веб-интерфейса</span><input id="device-url" type="url" placeholder="Например, http://192.168.1.100" autocomplete="url" /></label>
+              <button class="button button-primary" id="open-device">Открыть веб-интерфейс <span>↗</span></button>
+              <p class="helper-text">Адрес установки не предполагается автоматически. Если страница не открывается, проверьте подключение к её Wi‑Fi и настройки сети.</p>
+            </article>
+            <article class="panel connection-help">
+              <p class="eyebrow">ПОРЯДОК ДЕЙСТВИЙ</p><h2>Как подключиться</h2>
+              <div class="step"><span>1</span><p><strong>Подключитесь к Wi‑Fi установки</strong><small>Используйте сеть и пароль, указанные в руководстве установки.</small></p></div>
+              <div class="step"><span>2</span><p><strong>Уточните сетевой адрес</strong><small>Введите адрес, заданный установщиком или указанный в руководстве.</small></p></div>
+              <div class="step"><span>3</span><p><strong>Откройте интерфейс установки</strong><small>Команды и протокол обмена зависят от версии ПО установки.</small></p></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="page-section" id="documents">
+          <div class="page-heading"><div><p class="eyebrow">НОРМАТИВНАЯ ОСНОВА</p><h1>Документы</h1><p class="subtitle">Используйте документы, действующие для конкретной установки и типа счётчика</p></div></div>
+          <div class="panel document-card"><div class="document-icon">▤</div><div><span class="status-pill status-neutral">ТРЕБУЕТСЯ ДЛЯ ПОЛНОЙ РЕАЛИЗАЦИИ</span><h2>Руководство по эксплуатации ГАЗКОНТРОЛЬ-90028189.003 РЭ</h2><p>В имеющемся описании типа приведена ссылка на Приложение Б с методикой измерений. Текст приложения, формулы, последовательность операций и схема выбора критических сопел не предоставлены.</p><p><strong>Что необходимо загрузить:</strong> руководство с Приложением Б, применимую методику поверки счётчиков, перечень допущенных типов СИ и официальную схему критических сопел для моделей Газконтроль-6/10.</p></div></div>
+          <div class="notice notice-info"><span class="notice-icon">i</span><div><strong>Список счётчиков не предустановлен</strong><p>Описание типа установки не содержит перечня счётчиков, допущенных к поверке. Не полагайтесь на неподтверждённые названия, номера Госреестра или сведения о применимости.</p></div></div>
+        </section>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
